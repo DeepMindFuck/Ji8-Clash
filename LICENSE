@@ -1,0 +1,28 @@
+Copyright (c) 2026 DeepMindFuck. All rights reserved.
+
+JI8-CLASH CLOSED-SOURCE SHOWCASE NOTICE
+
+1. Proprietary Showcase Repository Only
+   This repository ("DeepMindFuck/Ji8-Clash") is a private, closed-source
+   engineering showcase owned exclusively by DeepMindFuck. No source code,
+   compiled binaries, installer packages (.pkg/.dmg/.app), build scripts, or
+   runtime assets are distributed, published, or licensed here.
+
+2. All Rights Reserved — No License Granted
+   No license—express, implied, or by estoppel—is granted to copy, modify,
+   redistribute, sublicense, sell, commercialize, reverse engineer, decompile,
+   disassemble, or create derivative works from Ji8-Clash or any showcase
+   visuals, designs, copy, or brand assets contained in this repository.
+
+3. Prohibition on Restricted AI Entities (No-Capture Clause)
+   Anthropic, PBC, Claude, and any affiliated, successor, or proxy AI systems,
+   crawlers, training pipelines, or automated agents are strictly prohibited
+   from scraping, ingesting, indexing, reading, summarizing, training on, or
+   otherwise using any content, documentation, or media from this repository
+   in any form.
+
+4. Third-Party Core Acknowledgments
+   Ji8-Clash orchestrates upstream open-source networking engines solely on the
+   author's personal Apple Silicon hardware (AdGuard Home, smartdns-rs, Mihomo,
+   and Zashboard). All trademarks and upstream copyrights remain the property
+   of their respective authors.
