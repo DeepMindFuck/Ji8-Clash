@@ -2,17 +2,18 @@
 
 <img src="assets/app-icon.png" alt="Ji8-Clash" width="108" />
 
-# Ji8-Clash · 鸡8Clash
+# Ji8-Clash · 鸡8Clash `v2.0.0`
 
 ### The Only Pure Apple Silicon Native Three-Core Clash Client
 
-**`512 KB` Menu Bar Binary · `< 19 MB` Closed RAM · `0.0%` Idle CPU · `10 Gbps` Zero-TUN Direct**<br />
-**Built-in `AdGuard Home + smartdns-rs + Mihomo` — Drop Any Subscription In. Zero Rules. Zero Config.**
+**`435 KB` Menu Bar Binary · `< 17 MB` Closed RAM · `0.0%` Idle CPU · `10 Gbps` Zero-TUN Direct**<br />
+**Built-in `AdGuard Home + smartdns-rs + Mihomo` — Ultra-Minimal Menu Bar · Laptop Power-Saving · Zero Rules.**
 
 <br />
 
+[![Version](https://img.shields.io/badge/Version-v2.0.0-10B981?style=flat-square)](#whats-new-in-v200--ultra-minimal-menu-bar--even-leaner-laptop-architecture)
 [![Apple Silicon](https://img.shields.io/badge/Apple_Silicon-Pure_Swift_6-111111?style=flat-square&logo=apple&logoColor=white)](#why-every-other-clash-client-feels-like-a-toy)
-[![Tiny Footprint](https://img.shields.io/badge/512_KB_Binary-＜19_MB_Closed-10B981?style=flat-square)](#1--dual-process-zero-webkit-isolation-1022-lighter-than-wrappers)
+[![Tiny Footprint](https://img.shields.io/badge/435_KB_Binary-＜17_MB_Closed-10B981?style=flat-square)](#1--dual-process-zero-webkit-isolation-1022-lighter-than-wrappers)
 [![10G Direct](https://img.shields.io/badge/10_Gbps_Direct-0_TUN_Overhead-0071E3?style=flat-square)](#2--scheme-a-14-route-bypass-10-gbps-full-line-rate-zero-sawtooth)
 [![Zero Config](https://img.shields.io/badge/Zero_Config-Import_&_Done-7C3AED?style=flat-square)](#3--zero-truncation-tcp-dns-stack-0-error--0-warn-verified)
 [![Showcase](https://img.shields.io/badge/Private_Closed--Source-Showcase_Only-8A1538?style=flat-square)](./LICENSE)
@@ -25,10 +26,21 @@
 
 <br />
 
-<img src="assets/hero-showcase-wall.jpg" alt="Ji8-Clash v1.0.0 — Pure Apple Silicon Native Three-Core Client" width="100%" />
+<img src="assets/hero-showcase-wall.jpg" alt="Ji8-Clash v2.0.0 — Pure Apple Silicon Native Three-Core Client" width="100%" />
 
 > **Stop looking for Releases — this is a private closed-source engineering showcase. No source, no binaries, not for sale.**
 > If your bloated Electron/Tauri Clash client suddenly feels slow and dated after scrolling down, mission accomplished. See [`LICENSE`](./LICENSE).
+
+---
+
+## What's New in v2.0.0 — Ultra-Minimal Menu Bar × Even Leaner Laptop Architecture
+
+Built on our zero-error dual-Mac baseline, **v2.0.0 strips away even more friction, footprint, and background power draw**:
+
+- **Zero-Clutter Menu Bar**: Removed every redundant status row, indicator, and version line from the dropdown (version cleanly homed inside the config modal). **Left-click the menu bar icon to instantly toggle the console; right-click shows only "Quit"** — zero menu clutter.
+- **Even Smaller Footprint**: Resident menu bar binary trimmed down to **`435 KB`** (entire `.app` is **`9.2 MB`**), closing the window drops resident physical memory to **`< 17 MB`** (`16.86 MB` measured, `+0.0 MB` across 100 cycles).
+- **24×7 Ultra-Low-Power Laptop Engineering**: Event-driven networking holds steady-state **`0 fork`**, display sleep / lock / occlusion automatically halts live pushing & rendering, core logs auto-rotate with **`76%`** lower FD usage.
+- **Verified Clean Across `48/48` Gates**: Accurate LAN noise stripping with full HTTP/3 QUIC preservation, pixel-locked Top-3 policy rows (`0.0 px` shift), CLT-free native uninstaller, and **`48/48`** automated red-team gates green.
 
 ---
 
@@ -38,27 +50,28 @@ Every mainstream macOS Clash client does the exact same lazy thing: **wrap a sin
 
 **Ji8-Clash breaks the mold from bare metal up** — the only pure Swift 6 ARM64 native three-core client on macOS:
 
-- **Smallest Footprint on the Market**: Resident menu bar binary is just **`512 KB`** (entire `.app` is **`9.8 MB`**). Build-time `otool -L` hard-bans `WebKit` — closing the window leaves **`< 19 MB` RAM** and **`0.0%` CPU**, crushing web wrappers by **`10×–22×`**.
+- **Smallest Footprint on the Market**: Resident menu bar binary is just **`435 KB`** (entire `.app` is **`9.2 MB`**). Build-time `otool -L` hard-bans `WebKit` — closing the window leaves **`< 17 MB` RAM** and **`0.0%` CPU**, crushing web wrappers by **`10×–22×`**.
 - **Soft-Router Three-Core Built In — Zero Rule Tinkering**: **AdGuard Home (`213k` ad rules) + smartdns-rs (`7k` low-latency CN DoH) + Mihomo** forged into one daemon. **Import any airport subscription and you're done — zero hand-written rules, zero custom proxy groups, zero override scripts.**
 - **Full `10 Gbps` Line Rate — Zero TUN Overhead**: **Scheme A** claims only **14 precision Fake-IP routes**. Domestic & LAN traffic **never touches `utun`**, hitting physical NIC hardware directly — flat full line-rate across **1G, 2.5G, and `10 Gbps` fiber & 10G NAS**.
-- **Zero-Compromise Craft & Reliability**: `100%` offline 3D Liquid Glass Globe + 40× Turbo Topology + 12 Hz GPU menu bar animator + dual-Mac **`0 ERROR / 0 WARN`** + **`44/44`** red-team gates PASS.
+- **Zero-Compromise Craft & Reliability**: Minimalist click/right-click menu bar + `100%` offline 3D Liquid Glass Globe + 40× Turbo Topology + 12 Hz GPU menu bar animator + dual-Mac **`0 ERROR / 0 WARN`** + **`48/48`** red-team gates PASS.
 
-<img src="assets/comparison-matrix.jpg" alt="Ji8-Clash vs Mainstream Clash Clients — Architectural Knockout Benchmark" width="100%" />
+<img src="assets/comparison-matrix.jpg" alt="Ji8-Clash v2.0.0 vs Mainstream Clash Clients — Architectural Knockout Benchmark" width="100%" />
 
-| Dimension | Mainstream Wrappers *(Verge Rev / Clash Party / FlClash)* | **Ji8-Clash v1.0.0 *(Only Pure ARM64 Native Three-Core)*** |
+| Dimension | Mainstream Wrappers *(Verge Rev / Clash Party / FlClash)* | **Ji8-Clash v2.0.0 *(Only Pure ARM64 Native Three-Core)*** |
 | :--- | :--- | :--- |
-| **Size & RAM** | 100+ MB web shell; burns **`150 – 450 MB`** even when closed | **`512 KB` host / `9.8 MB` app**; **`< 19 MB` & `0.0% CPU`** closed |
+| **Size & RAM** | 100+ MB web shell; burns **`150 – 450 MB`** even when closed | **`435 KB` host / `9.2 MB` app**; **`< 17 MB` & `0.0% CPU`** closed |
+| **Menu Bar UX** | Bloated multi-section dropdowns with background UI polling | **Ultra-minimal**: Left-click toggles console, right-click Quit only |
 | **Rules & Setup** | Single core chokes on ad rules; endless custom rules & override hacks | **AGH + SmartDNS + Mihomo built in** — import subscription & done |
 | **10G Line Rate** | Brute-force `0.0.0.0/0` TUN throttles 2.5G/10G into sawtooth drops | **Scheme A 14 routes** — domestic & 10G LAN bypass TUN at full rate |
-| **DNS & Recovery** | UDP truncation errors, LAN PTR spam, crashes lock system DNS | **Loopback TCP DNS** + **`< 2s` crash recovery** + **atomic rollback** |
+| **Power & Self-Heal** | Polling drain, log spam, crashes lock system DNS | **Steady `0 fork` + `76%` less FD** + **`< 2s` recovery** + **atomic rollback** |
 | **Full Visual Insight** | Plain-text connection logs — blind to real paths & blocks | **Offline mmap GeoIP + 3D Globe + 40× Orbs + 12 Hz Menu Bar** |
 
 ---
 
 ## Live True-Color Showcase (Zero Ghosting · Lossless / Keyframe-Only)
 
-### 1 · Menu Bar GPU Animator — `0.0%` Idle to `12.0 Hz` Full-Throttle
-Locked to Apple's `46×22pt` menu bar capsule. Prewarms **24 native `CGImage` frames** for pure GPU `CALayer.contents` pointer swaps: dead-center **`0.0% CPU`** when idle, blasts to **`12.0 Hz`** under heavy throughput, auto-freezes on screen sleep.
+### 1 · Minimalist Menu Bar GPU Animator — Left-Click Console · Right-Click Quit · `0.0%` Idle to `12.0 Hz`
+Locked to Apple's `46×22pt` menu bar capsule. v2.0.0 strips away dropdown clutter completely: **left-click directly toggles the console, right-click exposes only Quit**. Prewarms **24 native `CGImage` frames** for pure GPU `CALayer.contents` swaps — dead-center **`0.0% CPU`** when idle, blasts to **`12.0 Hz`** under throughput, auto-freezes on display sleep.
 
 <img src="assets/hero-sausage-turbo.webp" alt="Ji8-Clash — 1800px 30fps 100% Lossless GPU Menu Bar Animator" width="100%" />
 
@@ -108,12 +121,12 @@ Embedded **Zashboard** reverse-proxied strictly over authenticated loopback — 
 
 ## Architecture & 5 Flagship 2× Retina Deep-Dive Posters
 
-<img src="assets/architecture-gates.jpg" alt="Ji8-Clash — 2880x1520 2x Retina Three-Core Architecture & 44/44 Quality Gates" width="100%" />
+<img src="assets/architecture-gates.jpg" alt="Ji8-Clash v2.0.0 — 2880x1520 2x Retina Three-Core Architecture & 48/48 Quality Gates" width="100%" />
 
 ### 1 · Dual-Process Zero-WebKit Isolation (`10×–22×` Lighter Than Wrappers)
-Build-time `otool -L` hard-bans `WebKit` from the `512 KB` host binary; closing the separate console process reclaims 100% of `WebContent` instantly (`+0.0 MB` across 100 open/close cycles).
+Build-time `otool -L` hard-bans `WebKit` from the `435 KB` host binary; left-clicking launches the separate `667 KB` console process on demand and closing it reclaims 100% of `WebContent` instantly (**`16.86 MB`** closed, `+0.0 MB` across 100 open/close cycles).
 
-<img src="assets/poster-dual-process-isolation.jpg" alt="Ji8-Clash — Dual-Process Zero-WebKit Isolation & 100-Cycle Memory Benchmark" width="100%" />
+<img src="assets/poster-dual-process-isolation.jpg" alt="Ji8-Clash v2.0.0 — Dual-Process Zero-WebKit Isolation & 100-Cycle Memory Benchmark" width="100%" />
 
 ### 2 · Scheme A 14-Route Bypass (`10 Gbps` Full Line Rate · Zero Sawtooth)
 Only `198.18.0.0/15` and essential proxy routes enter TUN; domestic & 10G LAN traffic flies zero-copy over physical NICs while Option-2 `nettop` + NIC telemetry reconciles direct stats accurately.
@@ -121,7 +134,7 @@ Only `198.18.0.0/15` and essential proxy routes enter TUN; domestic & 10G LAN tr
 <img src="assets/poster-scheme-a-routing.jpg" alt="Ji8-Clash — Scheme A 14-Route Bypass & 10 Gbps Zero-Copy Direct" width="100%" />
 
 ### 3 · Zero-Truncation TCP DNS Stack (`0 ERROR / 0 WARN` Verified)
-`AdGuard Home (:53)` → `smartdns-rs (:5353)` runs over loopback TCP to eliminate UDP truncation; strips `"system"` DNS loops automatically, recovers crashed cores in `< 2s`, and atomically restores DHCP DNS on exit.
+`AdGuard Home (:53)` → `smartdns-rs (:5353)` runs over loopback TCP to eliminate UDP truncation; event-driven networking holds steady **`0 fork`**, strips `"system"` DNS loops automatically, recovers crashed cores in `< 2s`, and atomically restores DHCP DNS on exit.
 
 <img src="assets/poster-dns-zero-error.jpg" alt="Ji8-Clash — Zero-Truncation TCP DNS Loopback & Self-Healing Watchdog" width="100%" />
 
@@ -130,10 +143,10 @@ Sub-2 µs `mmap` offline MMDB lookups with **zero cloud uploads and zero externa
 
 <img src="assets/poster-geoip-telemetry-engine.jpg" alt="Ji8-Clash — 100% Offline Zero-Copy GeoIP & SQLite WAL Telemetry Engine" width="100%" />
 
-### 5 · Five-Phase `44/44` Red-Team Hard Gates · `0700` Isolation & CLT-Free Uninstall
-Strict `0700` runtime isolation, loopback CSRF-protected cookies, pure ARM64 `.pkg`, CLT-free clean uninstaller, and dual-Mac `12/12` fault-injection pass.
+### 5 · `48/48` Red-Team Hard Gates · `0700` Isolation & CLT-Free Uninstall
+Strict `0700` runtime isolation, loopback CSRF-protected cookies, steady **`0 fork`** power-saving architecture with **`76%`** lower FD usage, CLT-free clean uninstaller, and dual-Mac + `18/18` sandbox fault-injection pass.
 
-<img src="assets/poster-redteam-security-sandbox.jpg" alt="Ji8-Clash — Five-Phase 44/44 Red-Team Hard Gates, 0700 Isolation & CLT-Free Uninstall" width="100%" />
+<img src="assets/poster-redteam-security-sandbox.jpg" alt="Ji8-Clash v2.0.0 — 48/48 Red-Team Hard Gates, 0700 Isolation & CLT-Free Uninstall" width="100%" />
 
 ---
 
