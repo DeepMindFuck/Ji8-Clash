@@ -51,7 +51,7 @@ Every mainstream macOS Clash client does the exact same lazy thing: **wrap a sin
 | **Rules & Setup** | Single core chokes on ad rules; endless custom rules & override hacks | **AGH + SmartDNS + Mihomo built in** — import subscription & done |
 | **10G Line Rate** | Brute-force `0.0.0.0/0` TUN throttles 2.5G/10G into sawtooth drops | **Scheme A 14 routes** — domestic & 10G LAN bypass TUN at full rate |
 | **DNS & Recovery** | UDP truncation errors, LAN PTR spam, crashes lock system DNS | **Loopback TCP DNS** + **`< 2s` crash recovery** + **atomic rollback** |
-| **Spatial Telemetry** | Plain-text connection logs — blind to real paths & blocks | **Offline mmap GeoIP + 3D Globe + 40× Orbs + 12 Hz Menu Bar** |
+| **Full Visual Insight** | Plain-text connection logs — blind to real paths & blocks | **Offline mmap GeoIP + 3D Globe + 40× Orbs + 12 Hz Menu Bar** |
 
 ---
 
@@ -64,8 +64,8 @@ Locked to Apple's `46×22pt` menu bar capsule. Prewarms **24 native `CGImage` fr
 
 ---
 
-### 2 · 100% Offline 3D Liquid Glass Traffic Globe — Zero Cloud Tiles
-Pure offline vector WebGL with **`mmap` zero-copy GeoIP** — zero external map requests. Direct green arcs, two-hop purple proxy arcs, city heatmaps, and one-click Daylight / Dark Liquid Glass themes.
+### 2 · 100% Offline 3D Liquid Glass Traffic Globe — Works Even Offline · Zero Privacy Leaks
+Pure offline vector WebGL with **`mmap` zero-copy GeoIP** — zero external map servers, zero tracking. Direct green arcs, two-hop purple proxy arcs, city heatmaps, and one-click Daylight / Dark Liquid Glass themes.
 
 <img src="assets/demo-globe-3d.webp" alt="Ji8-Clash — 1860px Keyframe-Only Zero-Ghosting 3D Dark Liquid Glass Traffic Globe" width="100%" />
 
@@ -126,7 +126,7 @@ Only `198.18.0.0/15` and essential proxy routes enter TUN; domestic & 10G LAN tr
 <img src="assets/poster-dns-zero-error.jpg" alt="Ji8-Clash — Zero-Truncation TCP DNS Loopback & Self-Healing Watchdog" width="100%" />
 
 ### 4 · 100% Offline Zero-Copy GeoIP × SQLite WAL Telemetry Engine
-Sub-2 µs `mmap` offline MMDB lookups with **zero cloud uploads and zero map tile calls**; SQLite WAL hot/cold stratification passed 100k-event stress tests.
+Sub-2 µs `mmap` offline MMDB lookups with **zero cloud uploads and zero external map calls**; SQLite WAL hot/cold stratification passed 100k-event stress tests.
 
 <img src="assets/poster-geoip-telemetry-engine.jpg" alt="Ji8-Clash — 100% Offline Zero-Copy GeoIP & SQLite WAL Telemetry Engine" width="100%" />
 
